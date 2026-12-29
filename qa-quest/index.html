@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>QA Quest — пространство развития</title><link rel="stylesheet" href="styles.css"><script defer src="engine.js"></script><script defer src="demo.js"></script><script defer src="app.js"></script></head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+  <a class="brand" href="#overview"><span class="brandmark">Q<span>↗</span></span><span>QA Quest<small>Engineering growth</small></span></a>
+  <div class="season"><span class="season-dot"></span><div><b>Season 01</b><small>First Steps · 6 недель</small></div></div>
+  <nav aria-label="Разделы">
+    <button data-page="overview" class="selected"><span>◫</span> Обзор</button>
+    <button data-page="quests"><span>◇</span> Квесты <span class="nav-count" id="quest-count">0</span></button>
+    <button data-page="skills"><span>⌘</span> Навыки</button>
+    <button data-page="achievements"><span>✦</span> Достижения</button>
+    <button data-page="team"><span>◉</span> Команда</button>
+    <button data-page="ledger"><span>≡</span> История XP</button>
+  </nav>
+  <div class="side-bottom"><button class="plain" id="data-toggle">⚙ Данные и настройки</button><div class="side-profile"><span class="avatar">АК</span><div><b>Алексей К.</b><small>Демо-профиль</small></div></div></div>
+</aside>
+<main>
+<header class="topbar"><div><span class="breadcrumb">Рабочее пространство</span> <span class="slash">/</span> <strong id="crumb">Обзор</strong></div><div class="toolbar"><span class="demo"><i></i> Демо-данные</span><label class="sr-only" for="project">Проект</label><select id="project"><option value="all">Все проекты</option></select></div></header>
+<div id="content" class="content" aria-live="polite"></div>
+<footer>QA Quest · MVP <span>Игровой опыт не является оценкой эффективности сотрудника.</span></footer>
+</main></div>
+<dialog id="modal"><div id="modal-body"></div><button id="modal-close" class="btn secondary">Закрыть</button></dialog>
+<div id="toast" role="status" hidden></div>
+<input id="import-file" type="file" accept=".json,application/json" hidden>
+</body></html>
